@@ -96,8 +96,8 @@ STEPS = [
      "the pan wall."),
     ("Cook",
      "Cover and cook on medium-low for 3–5 min, until the edges look matte, "
-     "the rim is set and the underside is deep golden. Slide it onto a plate, "
-     "invert the skillet over it and turn both over. Cook uncovered 2–3 min "
+     "the rim is set and the underside is deep golden. Flip with a wide fish "
+     "spatula and cook uncovered 2–3 min "
      "more, until the center springs back and reads 93 °C (200 °F). Hold on "
      "the rack in the oven, uncovered. The pan builds heat: turn it down a "
      "notch after the first pancake."),
