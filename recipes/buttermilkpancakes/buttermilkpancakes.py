@@ -29,7 +29,7 @@ RULE = "#ead8bf"
 
 TITLE = "Light and Fluffy Buttermilk Pancakes"
 SUBTITLE = "Skillet-sized, with whipped egg whites"
-META = ["4 large pancakes, a full breakfast for 4", "15 min prep", "about 40 min at the stove"]
+META = ["4 large pancakes, a full breakfast for 4", "15 min prep", "about 35 min at the stove"]
 
 # (group, [(name, qty, note)]). Numbers are grams; strings are printed as-is.
 INGREDIENTS = [
@@ -40,13 +40,12 @@ INGREDIENTS = [
         ("Kosher salt", 3, "1 tsp Diamond, ½ tsp Morton"),
     ]),
     ("Whites", [
-        ("Eggs, large, separated", "2", "whites into a clean, grease-free bowl"),
+        ("Eggs, large, separated", "2", "whites into a clean, grease-free bowl, yolks into the butter"),
         ("Sugar", 12, "1 Tbsp"),
     ]),
     ("Wet", [
         ("Unsalted butter", 55, "4 Tbsp"),
-        ("Egg yolks", "2", "from above"),
-        ("Cream cheese", "–", "only if short on sour cream (table)"),
+                ("Cream cheese", "–", "only if short on sour cream (table)"),
         ("Sour cream", 230, "1 cup; short? see table"),
         ("Buttermilk", 360, "1½ cups; or powder + water (table)"),
     ]),
@@ -74,35 +73,31 @@ SUBS_INTRO = ("Find the row nearest the sour cream you have, and use all of it. 
 STEPS = [
     ("Heat",
      "Oven at 95 °C (200 °F) with a rack on a sheet pan for holding. Heat a "
-     "10 in (25 cm) carbon-steel skillet over medium for 3–4 min, until a "
+     "12 in (30 cm) carbon-steel skillet over medium for 4–5 min, until a "
      "drop of water skitters, then turn it to medium-low."),
     ("Dry",
      "In a large bowl on the scale, weigh the flour, baking powder, soda and "
      "salt, plus any buttermilk powder from the table. Whisk well."),
-    ("Butter",
-     "Melt the butter, covered, in short bursts in a 1 L (1 qt) jug. If using "
-     "cream cheese, add it for the last 10–15 s and whisk until smooth. Let it "
-     "cool to warm."),
+    ("Wet",
+     "Melt the butter in a small bowl in the microwave, about 1 min; if using "
+     "cream cheese, add it for the last 15 s and whisk smooth. Separate the "
+     "yolks straight into the butter and whisk, then whisk in the sour cream "
+     "and the buttermilk (or water)."),
     ("Whites",
      "Whip to soft peaks, add the sugar, and whip to firm, glossy peaks that "
-     "just bend at the tip. Not dry or grainy. They hold for the whole cook."),
-    ("Wet",
-     "Whisk the yolks into the butter, then the sour cream in 2–3 "
-     "additions, then stream in the buttermilk (or water) while whisking. "
-     "The batter should pour as a ribbon that mounds briefly before it "
-     "spreads; if stiffer, add up to 30 g water."),
-    ("Base batter",
+     "just bend at the tip. Not dry or grainy."),
+    ("Batter",
      "Pour the wet over the dry and fold just until no dry flour remains; "
-     "leave lumps."),
+     "leave lumps. Fold in the whites in one go, until only a few streaks "
+     "remain."),
     ("Each pancake",
-     "Film the skillet with ghee and wipe out the excess. Weigh a quarter of "
-     "the base (about 240 g) into the jug and fold in a quarter of the whites. "
-     "Pour into the center and spread to 17–18 cm (7 in), about 1 cm thick, "
-     "clear of the pan wall."),
+     "Film the skillet with ghee and wipe out the excess. Pour in a quarter "
+     "of the batter (about 265 g) and spread to about 23 cm (9 in), clear of "
+     "the pan wall."),
     ("Cook",
-     "Cover and cook on medium-low for 4–6 min, until the edges look matte, "
+     "Cover and cook on medium-low for 3–5 min, until the edges look matte, "
      "the rim is set and the underside is deep golden. Slide it onto a plate, "
-     "invert the skillet over it and turn both over. Cook uncovered 3–4 min "
+     "invert the skillet over it and turn both over. Cook uncovered 2–3 min "
      "more, until the center springs back and reads 93 °C (200 °F). Hold on "
      "the rack in the oven, uncovered. The pan builds heat: turn it down a "
      "notch after the first pancake."),
@@ -115,10 +110,12 @@ NOTES = [
      "Kefir or any cultured buttermilk works 1:1 for the "
      "buttermilk. Crème fraîche or Schmand can replace the sour cream for a "
      "milder tang."),
-    ("Size",
-     "For bigger appetites, make 1.25× with 3 whole eggs (about 325 g per "
-     "pancake). For 16 small pancakes, fold in all the whites at once and "
-     "cook 60 g each on a griddle, about 2 min per side, uncovered."),
+    ("Pan size",
+     "In a 10 in (25 cm) skillet, spread to 18 cm (7 in); the thicker "
+     "pancakes take 4–6 min covered and 3–4 min uncovered. For 16 small "
+     "pancakes, cook 60 g each on a griddle, about 2 min per side, uncovered."),
+    ("Bigger appetites",
+     "Make 1.25× with 3 whole eggs, about 330 g per pancake."),
     ("Heat",
      "Batters made with buttermilk powder brown quickly; keep the pan at "
      "medium-low."),
