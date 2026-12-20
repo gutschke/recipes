@@ -48,6 +48,7 @@ INGREDIENTS = [
                 ("Cream cheese", "–", "only if short on sour cream (table)"),
         ("Sour cream", 230, "1 cup; short? see table"),
         ("Buttermilk", 360, "1½ cups; or powder + water (table)"),
+        ("Vanilla extract", 5, "1 tsp"),
     ]),
     ("Griddle and serving", [
         ("Ghee, or butter + a little oil", "–", "for filming the skillet"),
@@ -81,8 +82,8 @@ STEPS = [
     ("Wet",
      "Melt the butter in a small bowl in the microwave, about 1 min; if using "
      "cream cheese, add it for the last 15 s and whisk smooth. Separate the "
-     "yolks straight into the butter and whisk, then whisk in the sour cream "
-     "and the buttermilk (or water)."),
+     "yolks straight into the butter and whisk, then whisk in the sour cream, "
+     "the buttermilk (or water) and the vanilla."),
     ("Whites",
      "Whip to soft peaks, add the sugar, and whip to firm, glossy peaks that "
      "just bend at the tip. Not dry or grainy."),
