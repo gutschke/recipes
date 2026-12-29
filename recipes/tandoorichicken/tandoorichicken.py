@@ -37,6 +37,7 @@ RECIPE = {
             ("3 g", "Kashmiri chili powder (1 tsp)"),
             ("1.5 g", "turmeric (½ tsp)"),
             ("1 g", "kasuri methi (dried fenugreek leaves), crumbled"),
+            ("1.5 g", "liquid smoke (¼ tsp)"),
             ("15 g", "lemon juice"),
             ("15 g", "EVOO"),
             ("100 g", "Greek yogurt"),
@@ -81,7 +82,7 @@ RECIPE = {
     ],
     "notes": [
         ("Oven",
-         "Add 1.5 g (¼ tsp) liquid smoke to the marinade. Wipe the skin as above, then roast skin side up on a rack over a foil-lined sheet pan at 220°C (425°F) to 72–74°C (162–165°F), about "
+         "Wipe the skin as above, then roast skin side up on a rack over a foil-lined sheet pan at 220°C (425°F) to 72–74°C (162–165°F), about "
          "18–22 min, first check at 15 min. Brush with the ghee and broil on high, about 15 cm (6 in) from the heat, "
          "2–4 min, until charred in spots and 80–85°C (175–185°F)."),
         ("Chicken",
@@ -92,7 +93,7 @@ RECIPE = {
         ("Other options",
          "Cao guo: 1 pod Indian black cardamom. Kashmiri chili: 1.5 g cayenne, or 3 g gochugaru. "
          "Kasuri methi: 0.5–1 g fenugreek seeds, toasted and ground with the other spices. "
-         "Black garlic: roasted garlic plus 5 g dark miso, whisked into the marinade instead of ground."),
+         "Black garlic: roasted garlic plus 5 g dark miso, whisked into the marinade instead of ground. Liquid smoke: leave it out over charcoal or wood."),
     ],
 }
 
