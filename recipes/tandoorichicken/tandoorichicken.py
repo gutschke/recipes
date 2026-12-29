@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""Builds <stem>.html and <stem>.pdf from the recipe data below.
+
+Photo: put <stem>.jpg/.jpeg/.png/.webp next to this script, or set
+RECIPE["photo"], and it appears at the top of the ingredient panel.
+"""
+import re
+import shutil
+import subprocess
+from html import escape
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+STEM = Path(__file__).stem
+
+RECIPE = {
+    "title": "Smoky Tandoori-Style Chicken Thighs",
+    "subtitle": "with black garlic, Chinese black cardamom and smoked paprika",
+    "meta": ["Serves 4", "35 minutes active", "45 minutes to 8 hours marinating"],
+    "photo": None,
+    # (group, [(quantity, ingredient)])
+    "ingredients": [
+        ("Spices to toast & grind", [
+            ("4 g", "cumin seeds (2 tsp)"),
+            ("3 g", "coriander seeds (1½ tsp)"),
+            ("1.5 g", "black peppercorns (½ tsp)"),
+            ("2", "cloves"),
+            ("½ pod", "Chinese black cardamom (cao guo), seeds only"),
+            ("2 pods", "green cardamom, seeds only"),
+        ]),
+        ("Marinade", [
+            ("15 g", "black garlic (3–4 cloves)"),
+            ("10 g", "fresh garlic (2 cloves), grated"),
+            ("15 g", "fresh ginger, finely grated"),
+            ("10 g", "kosher salt (1.25% of the chicken)"),
+            ("10 g", "smoked paprika, sweet or hot (1½ tbsp)"),
+            ("3 g", "Kashmiri chili powder (1 tsp)"),
+            ("1.5 g", "turmeric (½ tsp)"),
+            ("1 g", "kasuri methi (dried fenugreek leaves), crumbled"),
+            ("1.5 g", "liquid smoke (¼ tsp)"),
+            ("15 g", "lemon juice"),
+            ("15 g", "EVOO"),
+            ("100 g", "Greek yogurt"),
+        ]),
+        ("Chicken", [
+            ("800 g", "boneless, skinless chicken thighs (1¾ lb, about 6)"),
+            ("15 g", "ghee, melted"),
+        ]),
+        ("To finish", [
+            ("1", "lemon, in wedges"),
+            ("10 g", "cilantro, chopped"),
+        ]),
+    ],
+    # (title, text)
+    "steps": [
+        ("Toast and grind.",
+         "In a dry skillet over medium heat, toast the cumin, coriander, peppercorns and cloves for "
+         "1–2 min. Add both kinds of cardamom seeds for the last 30 seconds. Stop when the cumin is fragrant and a "
+         "shade darker. Tip out at once, cool, and grind to a fine powder."),
+        ("Build the marinade.",
+         "In a bowl large enough for the chicken, mash the black garlic with the salt to a smooth paste; "
+         "the salt acts as the abrasive. Work in the fresh garlic and ginger, then the ground spices, "
+         "paprika, chili, turmeric, kasuri methi, liquid smoke, lemon juice and EVOO. Whisk in the yogurt last. "
+         "Taste now, before any raw chicken goes in: it should be bold and a little too salty."),
+        ("Slash and marinate.",
+         "Pat the thighs dry and cut 2–3 slashes, about 1 cm (⅜ in) deep, across the thick parts. Toss, rubbing the "
+         "marinade into the cuts. Leave 45 min at room temperature, or 2–8 hours chilled. "
+         "Don't go longer: the raw ginger turns the surface mushy."),
+        ("Set up.",
+         "Heat the oven to 220°C (425°F). Set a wire rack over a foil-lined sheet pan. Shake off any thick "
+         "clumps of marinade, leaving a thin, even coat, and lay the thighs flat with space between them."),
+        ("Roast.",
+         "Roast to 72–74°C (162–165°F) in the thickest part, about 15–18 min. First check at 12 min."),
+        ("Baste and broil.",
+         "Brush with the ghee and broil on high, about 15 cm (6 in) from the heat, 2–4 min, until the "
+         "edges blacken in spots and the thighs reach 80–85°C (175–185°F), where the connective tissue softens. "
+         "Watch closely; black garlic and paprika go from charred to bitter fast."),
+        ("Rest and serve.",
+         "Rest 5 min. Finish with cilantro and lemon wedges. Serve with naan or rice."),
+    ],
+    "notes": [
+        ("Grill",
+         "Sear over medium-high direct heat, about 230°C (450°F), 2–3 min per side, on oiled grates. Move to "
+         "indirect heat, baste with the ghee, cover, and finish to 80–85°C (175–185°F)."),
+        ("Bone-in thighs",
+         "Use 1.1 kg (2½ lb), skin removed; salt and marinade stay the same. Roast 28–35 min, first check at 25 min, "
+         "then broil as above. Measure close to the bone without touching it."),
+        ("Make ahead",
+         "The ground spices keep for weeks in a sealed jar. The marinade, without chicken, keeps 2 days chilled."),
+        ("Other options",
+         "Cao guo: 1 pod Indian black cardamom. Kashmiri chili: 1.5 g cayenne, or 3 g gochugaru. "
+         "Kasuri methi: 0.5 g fenugreek seeds, toasted with the cumin. "
+         "Black garlic: roasted garlic plus 5 g dark miso. Liquid smoke: leave it out, especially on the grill."),
+    ],
+}
+
+CSS = """
+@page { size: Letter; margin: 0.45in 0.5in; }
+* { box-sizing: border-box; }
+html { font-size: %(size)spt; }
+body { margin: 0 auto; max-width: 7.5in; color: #2b2622; line-height: 1.32;
+       font-family: "Source Sans 3", "Source Sans Pro", "Noto Sans", "DejaVu Sans", Arial, sans-serif; }
+header { text-align: center; border-bottom: 2px solid #a8321f; padding-bottom: .45em; margin-bottom: .7em; }
+h1 { margin: 0; font: bold 2.1em/1.15 Georgia, "Noto Serif", "DejaVu Serif", serif; color: #a8321f; }
+.sub { font-style: italic; margin: .2em 0; }
+.meta { font-size: .92em; color: #6b5d52; }
+.cols { display: table; width: 100%%; table-layout: fixed; }
+.ing, .method { display: table-cell; vertical-align: top; }
+.ing { width: 35%%; background: #fbf1e6; padding: .6em .8em; border-radius: 6px; }
+.method { padding-left: 1.1em; }
+.ing h2 { font-size: .86em; letter-spacing: .06em; text-transform: uppercase; color: #a8321f;
+          margin: .65em 0 .15em; }
+.ing h2.first { margin-top: 0; }
+.ing ul { list-style: none; margin: 0; padding: 0; }
+.ing li { padding-left: .8em; text-indent: -.8em; line-height: 1.25; }
+.photo { display: block; width: 1.8in; margin: 0 auto .6em; border-radius: 8px; }
+.step { margin: 0 0 .5em; }
+.num { font-size: .82em; font-weight: bold; color: #fff; background: #a8321f; border-radius: 3px;
+       padding: .05em .45em; margin-right: .35em; white-space: nowrap; }
+.note { border-left: 4px solid #6f7f3a; background: #f3f5ea; padding: .35em .7em; margin: .55em 0 0; font-size: .95em; }
+"""
+
+
+def find_photo():
+    if RECIPE["photo"]:
+        return RECIPE["photo"]
+    for ext in (".jpg", ".jpeg", ".png", ".webp"):
+        if (HERE / (STEM + ext)).exists():
+            return STEM + ext
+    return None
+
+
+def render_html(size):
+    r, e = RECIPE, escape
+    photo = find_photo()
+    ing = f'<img class="photo" src="{e(photo)}" alt="{e(r["title"])}">' if photo else ""
+    for i, (group, items) in enumerate(r["ingredients"]):
+        ing += f'<h2{" class=first" if i == 0 else ""}>{e(group)}</h2><ul>'
+        ing += "".join(f"<li>{f'<b>{e(q)}</b> ' if q else ''}{e(t)}</li>" for q, t in items) + "</ul>"
+    steps = "".join(f'<p class="step"><span class="num">{n}</span><b>{e(t)}</b> {e(x)}</p>'
+                    for n, (t, x) in enumerate(r["steps"], 1))
+    notes = "".join(f'<div class="note"><b>{e(t)}.</b> {e(x)}</div>' for t, x in r["notes"])
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(r["title"])}</title><style>{CSS % {"size": size}}</style></head><body>
+<header><h1>{e(r["title"])}</h1><div class="sub">{e(r["subtitle"])}</div>
+<div class="meta">{" · ".join(map(e, r["meta"]))}</div></header>
+<div class="cols"><div class="ing">{ing}</div><div class="method">{steps}{notes}</div></div></body></html>"""
+
+
+def make_pdf(html, pdf):
+    """Write the PDF and return its page count."""
+    try:
+        from weasyprint import HTML
+    except ImportError:
+        chrome = next((c for c in ("google-chrome", "chromium", "chromium-browser", "chrome")
+                       if shutil.which(c)), None)
+        if not chrome:
+            raise SystemExit("Install WeasyPrint or Chrome to build the PDF.")
+        subprocess.run([chrome, "--headless", "--no-sandbox", "--no-pdf-header-footer",
+                        f"--print-to-pdf={pdf}", html.as_uri()], check=True, capture_output=True)
+        return len(re.findall(rb"/Type\s*/Page\b", pdf.read_bytes()))
+    doc = HTML(filename=str(html)).render()
+    doc.write_pdf(str(pdf))
+    return len(doc.pages)
+
+
+def main():
+    html, pdf = HERE / f"{STEM}.html", HERE / f"{STEM}.pdf"
+    size = 11.0
+    while True:
+        html.write_text(render_html(size), encoding="utf-8")
+        pages = make_pdf(html, pdf)
+        if pages == 1 or size <= 7.5:
+            break
+        size -= 0.25
+    print(f"{pdf.name}: {pages} page(s) at {size}pt")
+
+
+if __name__ == "__main__":
+    main()
