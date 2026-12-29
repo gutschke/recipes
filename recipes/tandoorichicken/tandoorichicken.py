@@ -20,24 +20,23 @@ RECIPE = {
     "photo": None,
     # (group, [(quantity, ingredient)])
     "ingredients": [
-        ("Spices to toast & grind", [
+        ("Spice paste", [
             ("4 g", "cumin seeds (2 tsp)"),
             ("3 g", "coriander seeds (1½ tsp)"),
             ("1.5 g", "black peppercorns (½ tsp)"),
             ("2", "cloves"),
             ("½ pod", "Chinese black cardamom (cao guo), seeds only"),
             ("0.3 g", "decorticated green cardamom seeds (⅛ tsp, or 2 pods)"),
+            ("10 g", "kosher salt (1.25% of the chicken)"),
+            ("15 g", "black garlic (3–4 cloves), thinly sliced"),
         ]),
         ("Marinade", [
-            ("15 g", "black garlic (3–4 cloves)"),
             ("10 g", "fresh garlic (2 cloves), grated"),
             ("15 g", "fresh ginger, finely grated"),
-            ("10 g", "kosher salt (1.25% of the chicken)"),
             ("10 g", "smoked paprika, sweet or hot (1½ tbsp)"),
             ("3 g", "Kashmiri chili powder (1 tsp)"),
             ("1.5 g", "turmeric (½ tsp)"),
             ("1 g", "kasuri methi (dried fenugreek leaves), crumbled"),
-            ("1.5 g", "liquid smoke (¼ tsp)"),
             ("15 g", "lemon juice"),
             ("15 g", "EVOO"),
             ("100 g", "Greek yogurt"),
@@ -56,18 +55,19 @@ RECIPE = {
         ("Toast and grind.",
          "In a dry skillet over medium heat, toast the cumin, coriander, peppercorns and cloves for "
          "1–2 min. Add both kinds of cardamom seeds for the last 30 seconds. Stop when the cumin is fragrant and a "
-         "shade darker. Tip out at once, cool, and grind to a fine powder."),
+         "shade darker. Tip out at once and let cool. Grind in an electric spice grinder with the salt and the sliced black garlic, "
+         "pulsing and scraping down, until no lumps remain. The salt and dry spices keep the sticky garlic from clumping."),
         ("Mix the marinade.",
-         "In a bowl large enough for the chicken, mash the black garlic, then whisk in the ground spices and all the other "
+         "In a bowl large enough for the chicken, whisk the ground spice mix with all the "
          "marinade ingredients. Taste now, before any raw chicken goes in: it should be bold and a little too salty."),
         ("Score and marinate.",
          "Pat the thighs dry. Score through the skin at 2 cm (¾ in) intervals, and cut 2–3 shallow slashes in the "
-         "thick parts of the meat side. Toss, rubbing the marinade into the cuts. "
+         "thick parts of the meat side. Rub the marinade into the meat side and all the cuts. "
          "Leave 45 min at room temperature, or 2–8 hours chilled. "
          "Don't go longer: the raw ginger turns the surface mushy."),
         ("Set up the grill.",
          "Heat one side to medium-high, about 230°C (450°F), and leave the other side off. Clean and oil the grates. "
-         "Shake off any thick clumps of marinade, leaving a thin, even coat."),
+         "Wipe the skin nearly clean, so it renders and browns before the marinade burns. Leave a thin, even coat on the meat side."),
         ("Cook over indirect heat.",
          "Lay the thighs skin side up on the cool side, cover, and cook to 72–74°C (162–165°F) in the thickest "
          "part, about 15–20 min. First check at 12 min. Much of the fat renders here, away from the flames."),
@@ -81,18 +81,18 @@ RECIPE = {
     ],
     "notes": [
         ("Oven",
-         "Roast skin side up on a rack over a foil-lined sheet pan at 220°C (425°F) to 72–74°C (162–165°F), about "
+         "Add 1.5 g (¼ tsp) liquid smoke to the marinade. Wipe the skin as above, then roast skin side up on a rack over a foil-lined sheet pan at 220°C (425°F) to 72–74°C (162–165°F), about "
          "18–22 min, first check at 15 min. Brush with the ghee and broil on high, about 15 cm (6 in) from the heat, "
          "2–4 min, until charred in spots and 80–85°C (175–185°F)."),
         ("Chicken",
          "Debone about 1.1 kg (2½ lb) bone-in thighs, keeping the skin attached; save the bones for stock. Skinless "
          "thighs also work and cook a few minutes faster."),
         ("Make ahead",
-         "The ground spices keep for weeks in a sealed jar. The marinade, without chicken, keeps 2 days chilled."),
+         "The toasted spices, ground without salt and black garlic, keep for weeks in a sealed jar. The marinade, without chicken, keeps 2 days chilled."),
         ("Other options",
          "Cao guo: 1 pod Indian black cardamom. Kashmiri chili: 1.5 g cayenne, or 3 g gochugaru. "
          "Kasuri methi: 0.5–1 g fenugreek seeds, toasted and ground with the other spices. "
-         "Black garlic: roasted garlic plus 5 g dark miso. Liquid smoke: leave it out, especially on the grill."),
+         "Black garlic: roasted garlic plus 5 g dark miso, whisked into the marinade instead of ground."),
     ],
 }
 
