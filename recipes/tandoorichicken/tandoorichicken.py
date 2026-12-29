@@ -26,7 +26,7 @@ RECIPE = {
             ("1.5 g", "black peppercorns (½ tsp)"),
             ("2", "cloves"),
             ("½ pod", "Chinese black cardamom (cao guo), seeds only"),
-            ("2 pods", "green cardamom, seeds only"),
+            ("0.3 g", "decorticated green cardamom seeds (⅛ tsp, or 2 pods)"),
         ]),
         ("Marinade", [
             ("15 g", "black garlic (3–4 cloves)"),
@@ -43,7 +43,7 @@ RECIPE = {
             ("100 g", "Greek yogurt"),
         ]),
         ("Chicken", [
-            ("800 g", "boneless, skinless chicken thighs (1¾ lb, about 6)"),
+            ("800 g", "boneless, skin-on chicken thighs (1¾ lb, about 6)"),
             ("15 g", "ghee, melted"),
         ]),
         ("To finish", [
@@ -57,39 +57,41 @@ RECIPE = {
          "In a dry skillet over medium heat, toast the cumin, coriander, peppercorns and cloves for "
          "1–2 min. Add both kinds of cardamom seeds for the last 30 seconds. Stop when the cumin is fragrant and a "
          "shade darker. Tip out at once, cool, and grind to a fine powder."),
-        ("Build the marinade.",
-         "In a bowl large enough for the chicken, mash the black garlic with the salt to a smooth paste; "
-         "the salt acts as the abrasive. Work in the fresh garlic and ginger, then the ground spices, "
-         "paprika, chili, turmeric, kasuri methi, liquid smoke, lemon juice and EVOO. Whisk in the yogurt last. "
-         "Taste now, before any raw chicken goes in: it should be bold and a little too salty."),
-        ("Slash and marinate.",
-         "Pat the thighs dry and cut 2–3 slashes, about 1 cm (⅜ in) deep, across the thick parts. Toss, rubbing the "
-         "marinade into the cuts. Leave 45 min at room temperature, or 2–8 hours chilled. "
+        ("Mix the marinade.",
+         "In a bowl large enough for the chicken, mash the black garlic, then whisk in the ground spices and all the other "
+         "marinade ingredients. Taste now, before any raw chicken goes in: it should be bold and a little too salty."),
+        ("Score and marinate.",
+         "Pat the thighs dry. Score through the skin at 2 cm (¾ in) intervals, and cut 2–3 shallow slashes in the "
+         "thick parts of the meat side. Toss, rubbing the marinade into the cuts. "
+         "Leave 45 min at room temperature, or 2–8 hours chilled. "
          "Don't go longer: the raw ginger turns the surface mushy."),
-        ("Set up.",
-         "Heat the oven to 220°C (425°F). Set a wire rack over a foil-lined sheet pan. Shake off any thick "
-         "clumps of marinade, leaving a thin, even coat, and lay the thighs flat with space between them."),
-        ("Roast.",
-         "Roast to 72–74°C (162–165°F) in the thickest part, about 15–18 min. First check at 12 min."),
-        ("Baste and broil.",
-         "Brush with the ghee and broil on high, about 15 cm (6 in) from the heat, 2–4 min, until the "
-         "edges blacken in spots and the thighs reach 80–85°C (175–185°F), where the connective tissue softens. "
-         "Watch closely; black garlic and paprika go from charred to bitter fast."),
+        ("Set up the grill.",
+         "Heat one side to medium-high, about 230°C (450°F), and leave the other side off. Clean and oil the grates. "
+         "Shake off any thick clumps of marinade, leaving a thin, even coat."),
+        ("Cook over indirect heat.",
+         "Lay the thighs skin side up on the cool side, cover, and cook to 72–74°C (162–165°F) in the thickest "
+         "part, about 15–20 min. First check at 12 min. Much of the fat renders here, away from the flames."),
+        ("Baste and char.",
+         "Brush with the ghee and move over direct heat, skin side down, 2–3 min, then turn for 1–2 min. "
+         "Look for blackened spots and 80–85°C (175–185°F), where the connective tissue softens. "
+         "Stay close: skin and ghee flare up, and black garlic and paprika go from charred to bitter fast. "
+         "Move back to the cool side if flames catch."),
         ("Rest and serve.",
-         "Rest 5 min. Finish with cilantro and lemon wedges. Serve with naan or rice."),
+         "Rest 5 min, skin side up. Finish with cilantro and lemon wedges. Serve with naan or rice."),
     ],
     "notes": [
-        ("Grill",
-         "Sear over medium-high direct heat, about 230°C (450°F), 2–3 min per side, on oiled grates. Move to "
-         "indirect heat, baste with the ghee, cover, and finish to 80–85°C (175–185°F)."),
-        ("Bone-in thighs",
-         "Use 1.1 kg (2½ lb), skin removed; salt and marinade stay the same. Roast 28–35 min, first check at 25 min, "
-         "then broil as above. Measure close to the bone without touching it."),
+        ("Oven",
+         "Roast skin side up on a rack over a foil-lined sheet pan at 220°C (425°F) to 72–74°C (162–165°F), about "
+         "18–22 min, first check at 15 min. Brush with the ghee and broil on high, about 15 cm (6 in) from the heat, "
+         "2–4 min, until charred in spots and 80–85°C (175–185°F)."),
+        ("Chicken",
+         "Debone about 1.1 kg (2½ lb) bone-in thighs, keeping the skin attached; save the bones for stock. Skinless "
+         "thighs also work and cook a few minutes faster."),
         ("Make ahead",
          "The ground spices keep for weeks in a sealed jar. The marinade, without chicken, keeps 2 days chilled."),
         ("Other options",
          "Cao guo: 1 pod Indian black cardamom. Kashmiri chili: 1.5 g cayenne, or 3 g gochugaru. "
-         "Kasuri methi: 0.5 g fenugreek seeds, toasted with the cumin. "
+         "Kasuri methi: 0.5–1 g fenugreek seeds, toasted and ground with the other spices. "
          "Black garlic: roasted garlic plus 5 g dark miso. Liquid smoke: leave it out, especially on the grill."),
     ],
 }
