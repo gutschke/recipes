@@ -57,7 +57,7 @@ RECIPE = {
          "In a dry skillet over medium heat, toast the cumin, coriander, peppercorns and cloves for "
          "1–2 min. Add both kinds of cardamom seeds for the last 30 seconds. Stop when the cumin is fragrant and a "
          "shade darker. Tip out at once and let cool. Grind in an electric spice grinder with the salt and the sliced black garlic, "
-         "pulsing and scraping down, until no lumps remain. The salt and dry spices keep the sticky garlic from clumping."),
+         "pulsing and scraping down, until no lumps remain. The salt acts as an abrasive and, with the dry spices, keeps the sticky garlic from clumping."),
         ("Mix the marinade.",
          "In a bowl large enough for the chicken, whisk the ground spice mix with all the "
          "marinade ingredients. Taste now, before any raw chicken goes in: it should be bold and a little too salty."),
@@ -88,8 +88,6 @@ RECIPE = {
         ("Chicken",
          "Debone about 1.1 kg (2½ lb) bone-in thighs, keeping the skin attached; save the bones for stock. Skinless "
          "thighs also work and cook a few minutes faster."),
-        ("Make ahead",
-         "The toasted spices, ground without salt and black garlic, keep for weeks in a sealed jar. The marinade, without chicken, keeps 2 days chilled."),
         ("Other options",
          "Cao guo: 1 pod Indian black cardamom. Kashmiri chili: 1.5 g cayenne, or 3 g gochugaru. "
          "Kasuri methi: 0.5–1 g fenugreek seeds, toasted and ground with the other spices. "
